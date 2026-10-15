@@ -14,3 +14,5 @@ Telegram-бот для студентов: учёт учебных дедлай�
 - [Evaluation](Evaluation): оценка идей экспертами, выбор победителя
 - [Concept](Concept): концепция, устав, классификация, экономика
 - [Stakeholders](Stakeholders): реестр заинтересованных сторон
+- [Team](https://github.com/KQ06/project/wiki/Team)
+- [Development](https://github.com/KQ06/project/wiki/Development)
