@@ -1,7 +1,5 @@
 # Инициация проекта: Telegram-бот «DeadlineBot»
 
-Лабораторная работа № 1. Инициация программного проекта.
-
 **Автор:** Помаз Андрей(KQ06)
 **Эксперты:** KQ06, Vladislav, Alexandr
 **Репозиторий:** https://github.com/KQ06/project
@@ -16,3 +14,8 @@ Telegram-бот для студентов: учёт учебных дедлай�
 - [Stakeholders](Stakeholders): реестр заинтересованных сторон
 - [Team](https://github.com/KQ06/project/wiki/Team)
 - [Development](https://github.com/KQ06/project/wiki/Development)
+- [Requirements](Requirements) — функциональные требования и use cases
+- [Non-functional-requirements](Non-functional-requirements) — измеримые НФТ
+- [Architecture](Architecture) — HLD, PlantUML-диаграмма
+- [WBS](WBS) — структурная декомпозиция
+- [Backlog](Backlog) — бэклог, лейблы, MoSCoW → [Issues](https://github.com/KQ06/project/issues)
