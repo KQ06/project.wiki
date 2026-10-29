@@ -5,7 +5,7 @@
 ![HLD DeadlineBot](https://raw.githubusercontent.com/KQ06/project/main/docs/hld.png)
 
 - Исходник PlantUML: [docs/hld.puml](https://github.com/KQ06/project/blob/main/docs/hld.puml)
-- Рендер: `plantuml -tpng docs/hld.puml` или https://www.plantuml.com/plantuml/uml/
+- Рендер: https://www.plantuml.com/plantuml/uml/
 
 ## Акторы
 
