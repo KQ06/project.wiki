@@ -19,3 +19,4 @@ Telegram-бот для студентов: учёт учебных дедлай�
 - [Architecture](Architecture) — HLD, PlantUML-диаграмма
 - [WBS](WBS) — структурная декомпозиция
 - [Backlog](Backlog) — бэклог, лейблы, MoSCoW → [Issues](https://github.com/KQ06/project/issues)
+- [Estimation](Estimation) — оценка задач (Planning Poker, PERT), расписание, критический путь и Road Map
