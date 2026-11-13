@@ -207,7 +207,6 @@ gantt
 - **Список проектов репозитория:** [Projects](https://github.com/KQ06/project/projects)
 - **Майлстоуны репозитория:** [Milestones](https://github.com/KQ06/project/milestones)
 - **Все задачи бэклога:** [GitHub Issues](https://github.com/KQ06/project/issues)
-- **Заблокированные задачи (Blocked Tasks):** [Issues: label:blocked](https://github.com/KQ06/project/issues?q=is%3Aissue+is%3Aopen+label%3Ablocked)
 - **Пулл-реквесты релиза:** [Pull Requests](https://github.com/KQ06/project/pulls?q=is%3Apr+is%3Amerged)
 
 [← Home](Home) · [Backlog](Backlog) · [Development](Development)
