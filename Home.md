@@ -21,3 +21,4 @@ Telegram-бот для студентов: учёт учебных дедлай�
 - [Backlog](Backlog) — бэклог, лейблы, MoSCoW → [Issues](https://github.com/KQ06/project/issues)
 - [Estimation](Estimation) — оценка задач (Planning Poker, PERT), расписание, критический путь и Road Map
 - [Budget](Budget) — бюджет проекта («снизу-вверх»), ДДС, EVM и сверка часов с GitHub Insights
+- [Pages](Pages) — публикация пользовательской документации на GitHub Pages через GitHub Actions
