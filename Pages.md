@@ -9,7 +9,9 @@
 ## Публичные ссылки
 
 - **Публичный сайт документации (GitHub Pages):** https://kq06.github.io/project/
-- **Пример зелёного прогона в GitHub Actions:** [Deploy docs to GitHub Pages #48601875512](https://github.com/KQ06/project/actions/runs/48601875512)
+- **Примеры зелёных прогонов в GitHub Actions:**
+  - Первый деплой: [Deploy docs to GitHub Pages #48601875512](https://github.com/KQ06/project/actions/runs/48601875512)
+  - Повторный деплой после правки `docs/index.md`: [Deploy docs to GitHub Pages #48603197931](https://github.com/KQ06/project/actions/runs/48603197931)
 - **Workflow публикации:** [`.github/workflows/pages.yml`](https://github.com/KQ06/project/blob/main/.github/workflows/pages.yml)
 
 ---
